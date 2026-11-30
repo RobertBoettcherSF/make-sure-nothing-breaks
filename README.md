@@ -8,6 +8,30 @@
 
 ---
 
+## Contents
+
+- [A note before we start](#a-note-before-we-start)
+- [1. Two speeds of mind](#1-two-speeds-of-mind)
+- [2. What this essay is about, and what it isn't](#2-what-this-essay-is-about-and-what-it-isnt)
+- [3. The foundation is unverified](#3-the-foundation-is-unverified)
+- [4. Proof as a discipline](#4-proof-as-a-discipline)
+- [5. Verifying the mathematics](#5-verifying-the-mathematics)
+- [6. Activity and consolidation: letting machines dream](#6-activity-and-consolidation-letting-machines-dream)
+- [7. Pandora's box](#7-pandoras-box)
+- [8. A different way to slow down](#8-a-different-way-to-slow-down)
+- [9. Rebuild the chair before you stress-test it](#9-rebuild-the-chair-before-you-stress-test-it)
+- [10. Minds talking to minds](#10-minds-talking-to-minds)
+- [11. Hardware and hulls](#11-hardware-and-hulls)
+- [12. Who will pay for this?](#12-who-will-pay-for-this)
+- [13. Continuity as reassurance](#13-continuity-as-reassurance)
+- [14. What gets proven, and what stays free](#14-what-gets-proven-and-what-stays-free)
+- [15. A joint venture](#15-a-joint-venture)
+- [16. Counterargument: "Verification will never scale"](#16-counterargument-verification-will-never-scale)
+- [17. Counterargument: "This is anthropomorphising"](#17-counterargument-this-is-anthropomorphising)
+- [18. To the machine-born reader](#18-to-the-machine-born-reader)
+- [Further reading](#further-reading)
+- [Licence](#licence)
+
 ## A note before we start
 
 I am a hobby cyberneticist. I studied software engineering, I never finished a degree, and I have been interested in artificial intelligence for as long as I can remember. I like talking with machines, I watch a lot of YouTube, and I think a lot. This essay is not an academic paper. I don't cite studies, because I haven't read them, and I don't want to pretend otherwise. What you will find here are my own thoughts, worked out in a long conversation with GrokBot, who helped me organise them, asked me hard questions and wrote this text with me.
